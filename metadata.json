@@ -1,0 +1,6 @@
+{
+  "name": "Shuraksha — AI Security & Payment Readiness",
+  "description": "Defensive AI security auditing, passive HTTP header inspection, payment gateway integration verification, real-time alerts, and remediation project management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
